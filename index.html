@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tanya Zhong — Bus Stop 20101118</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #eef2f5;
+      font-family: 'Public Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      padding: 24px 16px;
+      color: #2c363c;
+    }
+
+    /* Outer sign silhouette — concentric radii (inner + 6px padding) */
+    .sign-outer {
+      width: 100%;
+      max-width: 340px;
+      background: #ffffff;
+      padding: 6px;
+      border-radius: 118px 18px 18px 18px;
+      box-shadow:
+        0 0 0 1px #cbd5e1,
+        0 18px 38px rgba(15, 23, 42, 0.14);
+    }
+
+    .sign-inner {
+      overflow: hidden;
+      border-radius: 112px 12px 12px 12px;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Upper blue TfNSW Bus section */
+    .sign-top {
+      background-color: #0080c6;
+      padding: 18px 18px 50px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* 18px offset + 94px radius = 112px center (exact match with top-left corner) */
+    .bus-roundel {
+      width: 188px;
+      height: 188px;
+      border: 19px solid #ffffff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      user-select: none;
+    }
+
+    .bus-roundel span {
+      color: #ffffff;
+      font-size: 122px;
+      font-weight: 700;
+      line-height: 1;
+      transform: translateY(-1px);
+    }
+
+    .stop-name {
+      color: #ffffff;
+      font-size: 36px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      line-height: 1.15;
+      margin-top: 58px;
+    }
+
+    /* Dark slate Services / Stop Number bar */
+    .services-bar {
+      background-color: #2c363c;
+      color: #ffffff;
+      padding: 7px 18px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .services-label {
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .stop-number {
+      font-size: 17px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.01em;
+    }
+
+    .stop-number small {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-right: 4px;
+    }
+
+    /* Service rows with inset dividers */
+    .service-list {
+      list-style: none;
+      background: #ffffff;
+    }
+
+    .service-row {
+      position: relative;
+      height: 56px;
+      display: flex;
+      align-items: center;
+    }
+
+    .service-row:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      left: 10px;
+      right: 10px;
+      bottom: 0;
+      height: 1.5px;
+      background-color: #c9cfd4;
+    }
+
+    .service-link {
+      width: 100%;
+      height: 100%;
+      padding: 0 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      color: #2c363c;
+      transition: background-color 0.15s ease;
+    }
+
+    .service-link:hover {
+      background-color: #f1f7fb;
+    }
+
+    .service-link:hover .service-title {
+      color: #0080c6;
+    }
+
+    .service-title {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      transition: color 0.15s ease;
+    }
+
+    .service-sub {
+      font-size: 13px;
+      font-weight: 600;
+      color: #5b6770;
+    }
+
+    /* Bottom footer bar */
+    .sign-footer {
+      background-color: #2c363c;
+      color: #ffffff;
+      padding: 8px 18px 10px;
+      font-size: 16px;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+    }
+
+    .sign-footer a {
+      color: inherit;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <main class="sign-outer" aria-label="Bus Stop 20101118 - Tanya Zhong">
+    <div class="sign-inner">
+      <header class="sign-top">
+        <div class="bus-roundel" aria-hidden="true">
+          <span>B</span>
+        </div>
+        <h1 class="stop-name">Tanya Zhong</h1>
+      </header>
+
+      <div class="services-bar">
+        <span class="services-label">Services</span>
+        <span class="stop-number"><small>BUS STOP</small>20101118</span>
+      </div>
+
+      <ul class="service-list">
+        <li class="service-row">
+          <a class="service-link" href="https://github.com/tzho2546" target="_blank" rel="noopener noreferrer">
+            <span class="service-title">Github</span>
+            <span class="service-sub">tzho2546 ↗</span>
+          </a>
+        </li>
+        <li class="service-row">
+          <a class="service-link" href="mailto:info@mengxin18n.us">
+            <span class="service-title">Email Me</span>
+          </a>
+        </li>
+        <li class="service-row" aria-hidden="true"></li>
+        <li class="service-row" aria-hidden="true"></li>
+      </ul>
+
+      <footer class="sign-footer">
+        <a href="https://mengxin18n.us">mengxin18n.us</a>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
