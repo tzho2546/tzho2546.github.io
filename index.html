@@ -82,34 +82,53 @@
       margin-top: 58px;
     }
 
-    /* Dark slate Services / Stop Number bar */
+    /* Dark slate Services / Profession bar */
     .services-bar {
       background-color: #2c363c;
       color: #ffffff;
-      padding: 7px 18px;
+      padding: 7px 14px;
       display: flex;
       align-items: baseline;
       justify-content: space-between;
-      gap: 8px;
+      gap: 6px;
     }
 
     .services-label {
-      font-size: 15px;
+      font-size: 14px;
       font-weight: 500;
+      white-space: nowrap;
     }
 
     .stop-number {
-      font-size: 17px;
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: flex-end;
+      gap: 2px 4px;
+      font-size: 14.5px;
       font-weight: 600;
       font-variant-numeric: tabular-nums;
       letter-spacing: 0.01em;
     }
 
+    .stop-number small,
+    .stop-number a {
+      white-space: nowrap;
+    }
+
     .stop-number small {
-      font-size: 10.5px;
+      font-size: 9px;
       font-weight: 600;
-      letter-spacing: 0.04em;
-      margin-right: 4px;
+      letter-spacing: 0.03em;
+    }
+
+    .stop-number a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .stop-number a:hover {
+      text-decoration: underline;
     }
 
     /* Service rows with inset dividers */
@@ -184,10 +203,14 @@
       color: inherit;
       text-decoration: none;
     }
+
+    .sign-footer a:hover {
+      text-decoration: underline;
+    }
   </style>
 </head>
 <body>
-  <main class="sign-outer" aria-label="Tanya Zhong - SIGS RA">
+  <main class="sign-outer" aria-label="Tanya Zhong - Tsinghua SIGS Research Assistant">
     <div class="sign-inner">
       <header class="sign-top">
         <div class="bus-roundel" aria-hidden="true">
@@ -198,7 +221,11 @@
 
       <div class="services-bar">
         <span class="services-label">Services</span>
-        <span class="stop-number"><small>Profession</small>Tsinghua SIGS RA</span>
+        <span class="stop-number">
+          <small>Profession</small>
+          <a href="https://www.sigs.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer">Tsinghua SIGS</a>
+          <small>Research Assistant</small>
+        </span>
       </div>
 
       <ul class="service-list">
@@ -235,7 +262,7 @@
       </ul>
 
       <footer class="sign-footer">
-        <a href="https://mengxin18n.us">UNSW'24 MIT USYD'20 BE Hons</a>
+        <a href="https://www.unsw.edu.au/" target="_blank" rel="noopener noreferrer">UNSW</a>'24 MIT <a href="https://www.sydney.edu.au/" target="_blank" rel="noopener noreferrer">USYD</a>'20 BE Hons
       </footer>
     </div>
   </main>
